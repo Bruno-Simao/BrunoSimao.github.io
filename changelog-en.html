@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility Audit - What's New</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #0056b3;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style-type: '✔  ';
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .version-date {
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+        }
+
+        .new-feature {
+            background-color: #e9f5ff;
+            border-left: 5px solid #007bff;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+        }
+        
+        .call-to-action {
+            background-color: #fffbe6;
+            border: 1px solid #ffe58f;
+            border-left: 5px solid #ffc107;
+            padding: 15px 20px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .call-to-action a {
+            color: #0056b3;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .call-to-action a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>What's New in Accessibility Audit</h1>
+        <p>Thank you for using my extension! Here are the new features in the latest version.</p>
+
+        <div class="call-to-action">
+            <h2>A small gesture with a big impact ⭐</h2>
+            <p>I dedicate my time to creating and maintaining this extension with great care. As a solo developer, your opinion is my main motivation.</p>
+            <p>The truth is, few reviews make it hard for new people to discover the tool. If it helps you, a 5-star rating in the store is the greatest support you can give me.</p>
+            <p><strong><a href="https://chromewebstore.google.com/detail/acessibilidade-auditoria/adddfplfbobbfpfgnejjnhajmlgdifpp?utm_source=ext_changelog" target="_blank">Click here to leave your review!</a></strong></p>
+        </div>
+        
+        <div class="new-feature">
+            <h2>Version 3.0 <span class="version-date">(August 2025)</span></h2>
+            <ul>
+                <li>
+                    <strong>Full Internationalization:</strong> The extension is now fully available in English! The interface, menus, and reports automatically adapt to your browser's language.
+                </li>
+                <li>
+                    <strong>Precise Region Analysis:</strong> You can now focus your audit on semantic regions of the page! I've added a new "Check by region" submenu that allows you to analyze the Header, Navigation, Main Content, Footer, and Complementary Content (`<aside>`) separately.
+                </li>
+                <li>
+                    <strong>Enhanced CSV Reports:</strong> Exported CSV files now include test context (URL, date, scope) and management columns (Status, Owner, etc.), and are also translated.
+                </li>
+                 <li>
+                    <strong>Updated Audit Engine:</strong> I've updated the core library (axe-core) to the latest version, ensuring more accurate tests aligned with the latest WCAG guidelines.
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

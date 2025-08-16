@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "version": "3.0",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "pt_BR",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "activeTab"
+  ],
+  "content_security_policy": {
+    "sandbox": "sandbox allow-scripts; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline' 'unsafe-eval' blob:"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "axe.min.js",
+        "injected.js",
+        "locales/pt_BR.json",
+        "locales/en.json",
+        "changelog.html",
+        "changelog_script.js",
+        "vlibras/index.html",
+        "vlibras/app/player/index.html",
+        "vlibras/app/iframe_middleware.js",
+        "vlibras/app/player/vlibras-plugin.js",
+        "vlibras/app/player/UnityLoader.js",
+        "vlibras/app/player/playerweb.json"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "sandbox": {
+    "pages": [
+      "vlibras/app/player/index.html"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade Auditoria - Novidades</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #0056b3;
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style-type: '✔  ';
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .version-date {
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+        }
+
+        .new-feature {
+            background-color: #e9f5ff;
+            border-left: 5px solid #007bff;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+        }
+        
+        .call-to-action {
+            background-color: #fffbe6;
+            border: 1px solid #ffe58f;
+            border-left: 5px solid #ffc107;
+            padding: 15px 20px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .call-to-action a {
+            color: #0056b3;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .call-to-action a:hover {
+            text-decoration: underline;
+        }
+
+        .button-group {
+            margin-bottom: 20px;
+        }
+
+        #translate-with-vlibras {
+            padding: 8px 15px;
+            border: 1px solid #007bff;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="button-group">
+            <button id="translate-with-vlibras">Traduzir com VLibras</button>
+        </div>
+        <h1>Novidades na Acessibilidade Auditoria</h1>
+        <p>Agradeço por usar a minha extensão! Aqui estão as novidades da versão mais recente.</p>
+
+        <div class="call-to-action">
+            <h2>Um pequeno gesto com um grande impacto ⭐</h2>
+            <p>Dedico meu tempo para criar e manter esta extensão com muito carinho. Como desenvolvedor solo, a sua opinião é minha principal motivação.</p>
+            <p>A verdade é que poucas avaliações tornam difícil que novas pessoas descubram a ferramenta. Se ela te ajuda, uma avaliação de 5 estrelas na loja é o maior apoio que você pode me dar.</p>
+            <p><strong><a href="https://chromewebstore.google.com/detail/acessibilidade-auditoria/adddfplfbobbfpfgnejjnhajmlgdifpp?utm_source=ext_changelog" target="_blank">Clique aqui para deixar sua avaliação!</a></strong></p>
+        </div>
+        
+        <div class="new-feature">
+            <h2>Versão 3.0 <span class="version-date">(Agosto de 2025)</span></h2>
+            <ul>
+                <li>
+                    <strong>Internacionalização Completa:</strong> A extensão agora está totalmente disponível em Inglês! A interface, os menus e os relatórios se adaptam automaticamente ao idioma do seu navegador.
+                </li>
+                <li>
+                    <strong>Análise Precisa por Região:</strong> Adicionei um novo submenu "Verificar por região" que permite analisar separadamente o Cabeçalho, Navegação, Conteúdo Principal, Rodapé e Conteúdo Complementar (`<aside>`).
+                </li>
+                <li>
+                    <strong>Relatórios (CSV) Aprimorados:</strong> Os arquivos CSV exportados agora incluem o contexto do teste (URL, data, escopo) e colunas de gestão (Status, Responsável, etc.), além de estarem traduzidos.
+                </li>
+                 <li>
+                    <strong>Motor de Análise Atualizado:</strong> Atualizei a biblioteca (axe-core) para a versão mais recente, garantindo testes mais precisos e alinhados com as últimas diretrizes da WCAG.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="changelog_script.js"></script>
+</body>
+
+</html>
